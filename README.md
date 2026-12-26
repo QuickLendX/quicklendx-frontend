@@ -37,6 +37,7 @@ business logic.
 | ------------- | -------- | ----------- | --------------------------------------------------------------------------- |
 | `SENTRY_DSN`  | No       | `""`        | Sentry DSN for error tracking. When empty, Sentry is disabled.              |
 | `STELLAR_NETWORK` | No   | `"testnet"` | Which Stellar network the client targets: `testnet` or `mainnet`. Unset or unrecognized values fall back to `testnet`. |
+| `SOROBAN_RPC_URL` | No   | `"https://soroban-testnet.stellar.org"` | Soroban RPC endpoint URL (`http://` or `https://`). Unset, blank, or invalid values fall back to the Soroban testnet RPC URL. |
 
 ## Mock API server for local dev
 
